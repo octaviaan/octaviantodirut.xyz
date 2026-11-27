@@ -27,6 +27,11 @@ export const metadata: Metadata = {
   },
   description:
     "Senior Product Designer crafting digital products with cinematic clarity and sharp commercial focus.",
+  verification: {
+    other: {
+      "msvalidate.01": "488A1A26C49E8661DAD574D683D35682",
+    },
+  },
 };
 
 export default function RootLayout({
